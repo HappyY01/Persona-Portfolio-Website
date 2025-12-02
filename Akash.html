@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Akash chaudhary — Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio homepage for Your Name — developer, designer, creator."
+    />
+    <!-- Google Font (optional) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* ---------- Simple reset ---------- */
+      :root {
+        --bg: #0f1724; /* deep navy */
+        --card: #0b1220;
+        --muted: #94a3b8;
+        --accent: #6ee7b7; /* mint */
+        --glass: rgba(255, 255, 255, 0.04);
+        --radius: 14px;
+        font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        margin: 0;
+        background: linear-gradient(180deg, #071029 0%, var(--bg) 55%);
+        color: #e6eef8;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        line-height: 1.45;
+        padding: 32px 20px;
+      }
+      /* ---------- Layout ---------- */
+      .container {
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 28px;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .logo-badge {
+        width: 46px;
+        height: 46px;
+        border-radius: 10px;
+        background: linear-gradient(135deg, var(--accent), #3b82f655);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        color: #012;
+        box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6);
+      }
+
+
+      ul li a {
+
+      color:red;
+
+      }
+      nav ul {
+        display: flex;
+        gap: 16px;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      nav a {
+        color: var(--muted);
+        text-decoration: none;
+        padding: 8px 12px;
+        border-radius: 10px;
+        font-weight: 600;
+      }
+      nav a:hover {
+        color: #fff;
+        background: var(--glass);
+      }
+      .cta {
+        background: linear-gradient(90deg, var(--accent), #60a5fa);
+        color: #042226;
+        padding: 10px 14px;
+        border-radius: 12px;
+        text-decoration: none;
+        font-weight: 700;
+      }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        display: grid;
+        grid-template-columns: 1fr 380px;
+        gap: 28px;
+        align-items: center;
+        margin-bottom: 40px;
+      }
+      .intro {
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.02),
+          transparent
+        );
+        padding: 28px;
+        border-radius: var(--radius);
+        box-shadow: 0 6px 24px rgba(2, 6, 23, 0.6);
+      }
+      .eyebrow {
+        color: var(--accent);
+        font-weight: 700;
+        font-size: 14px;
+        margin-bottom: 8px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 36px;
+        line-height: 1.02;
+      }
+      p.lead {
+        color: var(--muted);
+        margin-top: 12px;
+      }
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 18px;
+      }
+      .tag {
+        background: rgba(255, 255, 255, 0.03);
+        padding: 8px 10px;
+        border-radius: 999px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+      .actions {
+        display: flex;
+        gap: 12px;
+        margin-top: 22px;
+      }
+      .btn-primary {
+        background: linear-gradient(90deg, var(--accent), #60a5fa);
+        padding: 10px 16px;
+        border-radius: 12px;
+        color: #042226;
+        text-decoration: none;
+        font-weight: 700;
+      }
+      .btn-outline {
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        padding: 10px 14px;
+        border-radius: 12px;
+        color: var(--muted);
+        text-decoration: none;
+      }
+
+      /* ---------- Side card ---------- */
+      .profile-card {
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.02),
+          transparent
+        );
+        padding: 20px;
+        border-radius: 16px;
+        box-shadow: 0 6px 30px rgba(2, 6, 23, 0.6);
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      .avatar {
+        width: 100%;
+        height: 220px;
+        border-radius: 12px;
+        background: linear-gradient(120deg, #0ea5a5, #6366f1);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 42px;
+        font-weight: 800;
+        color: #012;
+      }
+      .meta-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+      }
+      .meta {
+        display: flex;
+        flex-direction: column;
+      }
+      .meta small {
+        color: var(--muted);
+      }
+      .socials {
+        display: flex;
+        gap: 8px;
+        margin-top: 6px;
+      }
+      .socials a {
+        display: inline-flex;
+        padding: 8px;
+        border-radius: 10px;
+        background: rgba(255, 255, 255, 0.02);
+        text-decoration: none;
+        color: var(--muted);
+        font-weight: 700;
+      }
+
+      /* ---------- Projects / grid ---------- */
+      .section {
+        margin-top: 10px;
+      }
+      .section h2 {
+        margin: 0 0 12px 0;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+      .card {
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.02),
+          transparent
+        );
+        padding: 18px;
+        border-radius: 12px;
+      }
+      .card img {
+        width: 100%;
+        height: 140px;
+        object-fit: cover;
+        border-radius: 8px;
+        display: block;
+        margin-bottom: 12px;
+      }
+      .card h3 {
+        margin: 0 0 6px 0;
+      }
+      .card p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      /* ---------- Contact ---------- */
+      .contact {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        justify-content: space-between;
+        padding: 18px;
+        border-radius: 12px;
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.02),
+          transparent
+        );
+      }
+      .contact .email {
+        font-weight: 700;
+      }
+
+      /* ---------- Footer ---------- */
+      footer {
+        margin-top: 36px;
+        text-align: center;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      /* ---------- Responsive ---------- */
+      @media (max-width: 980px) {
+        .hero {
+          grid-template-columns: 1fr;
+        }
+        .grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 640px) {
+        header {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        nav ul {
+          flex-wrap: wrap;
+        }
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        h1 {
+          font-size: 28px;
+        }
+        .avatar {
+          height: 160px;
+        }
+        body {
+          padding: 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="logo">
+          <div class="logo-badge">Ak</div>
+          <div>
+            <div style="font-weight: 300">Akash chaudhary</div>
+             <!-- <div style="font-weight: 300">Muskan Agarwal</div>
+              <div style="font-weight: 300">Muskan Agarwal</div>
+               <div style="font-weight: 300">Muskan Agarwal</div> -->
+
+            <div style="font-size: 13px; color: var(--muted)">
+              Frontend Developer · Designer
+
+               <!-- <p><a href="akash.html">akash</a></p> -->
+
+               
+               <!-- <select>
+                <option><a href="akash.html">akash</a></option>
+               </select> -->
+
+              
+            </div>
+          </div>
+        </div>
+        <nav>
+          <ul>
+            <li><a  href="muskan.html">Muskan</a></li>
+            <!-- <li><a  href="akash.html">Akash</a></li> -->
+            <li><a  href="Anushka.html">Anushka</a></li>
+            <li><a  href="Aryan.html">Aryan</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+             <li><a class="cta" href="index.html">Signup</a></li>
+            <li><a class="cta" href="#contact">Hire me</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="intro">
+            <div class="eyebrow">
+              Hello — I build delightful web experiences
+            </div>
+            <h1>
+              I'm Akash chaudhary — a Frontend developer building interfaces with
+              attention to detail.
+            </h1>
+            <p class="lead">
+              I help startups and teams design and ship delightful products. My
+              work focuses on performance, accessibility and beautiful
+              micro-interactions.
+            </p>
+
+            <div class="tags">
+              <div class="tag">React</div>
+              <div class="tag">JavaScript</div>
+              <div class="tag">CSS / UI</div>
+              <div class="tag">Design Systems</div>
+            </div>
+
+            <div class="actions">
+              <a class="btn-primary" href="#projects">View projects</a>
+              <a class="btn-outline" href="#about">About me</a>
+            </div>
+          </div>
+
+          <aside class="profile-card">
+            <div class="avatar"></div>
+            <div class="meta-row">
+              <div class="meta">
+                <small>Location</small>
+                <div>India</div>
+              </div>
+              <div class="meta">
+                <small>Experience</small>
+                <!-- <div>3+ years</div> -->
+              </div>
+            </div>
+
+            <div>
+              <small>Skills</small>
+              <div style="margin-top: 8px">
+                UI Design · Frontend · Typescript · Accessibility
+              </div>
+            </div>
+
+            <div>
+              <small>Connect</small>
+              <div class="socials">
+                <a href="#">GitHub</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Twitter</a>
+              </div>
+            </div>
+          </aside>
+        </section>
+
+        <section id="projects" class="section">
+          <h2>Selected projects</h2>
+          <div class="grid">
+            <article class="card">
+              <img
+                src="https://cosaslearning.com/wp-content/uploads/2022/01/Screenshot-72.png"
+              />
+              <h3>Project One</h3>
+              <p>
+                A short description explaining the problem and the solution you
+                built. Add a link to case study.
+              </p>
+            </article>
+
+            <article class="card">
+              <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+                alt="Project screenshot"
+              />
+              <h3>Project Two</h3>
+              <p>
+                Another short blurb about what you built, technologies used and
+                outcome.
+              </p>
+            </article>
+
+            <article class="card">
+              <img
+                src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder"
+                alt="Project screenshot"
+              />
+              <h3>Project Three</h3>
+              <p>
+                Quick summary — include metrics where possible (e.g., improved
+                performance by 30%).
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="about" class="section">
+          <h2>About me</h2>
+          <div class="card" style="margin-top: 12px">
+            <p style="margin: 0; color: var(--muted)">
+              I'm a frontend developer who loves crafting clean, accessible
+              interfaces. I focus on building fast UIs with maintainable code
+              and delightful UX. When I'm not coding, I enjoy photography and
+              experimenting with micro-interactions.
+            </p>
+          </div>
+        </section>
+
+        <section id="contact" class="section" style="margin-top: 18px">
+          <h2>Contact</h2>
+          <div class="contact" style="margin-top: 12px">
+            <div>
+              <div style="font-size: 18px; font-weight: 700">
+                Let's build something together
+              </div>
+              <div style="color: var(--muted); margin-top: 6px">
+                Email me at
+                <span class="email">2009.akashchaudhary@gmail.com</span> or use the
+                link below.
+              </div>
+            </div>
+            <div>
+              <a class="btn-primary" href="2009.akashchaudhary@gmail.com"
+                >Email me</a
+              >
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        © <span id="year"></span> Akash chaudhary — but with HTML & CSS
+      </footer>
+    </div>
+
+    <script>
+      // small script: update year dynamically
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
